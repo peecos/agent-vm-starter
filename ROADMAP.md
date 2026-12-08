@@ -18,3 +18,11 @@ December 8, 2026, after source/Skill validation, desktop/mobile checks without
 JavaScript and a separate-agent milestone review. The next step is one selected
 standalone first-use qualification. No automatic services, new model invocation,
 owner transfer or named-roster adoption follows from this source release.
+
+## Dedicated product site — December 8, 2026
+
+Owner-promoted publication milestone, current: a dedicated GitHub Pages product
+site under the peecos umbrella with canonical master/source authority preserved.
+Agent VM Starter uses the nickname Staff in a Box. Exit: reviewed static site,
+useful product/source/master links, mobile/no-JavaScript checks and verified live
+publication. Runtime acceptance, agent activation and image exits stay unchanged.

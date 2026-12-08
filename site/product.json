@@ -1,0 +1,107 @@
+{
+  "repo": "agent-vm-starter",
+  "name": "Staff in a Box",
+  "technical_name": "Agent VM Starter",
+  "kind": "Independent agent workspace",
+  "headline": "Staff in a Box",
+  "lead": "A dedicated computer for the work you delegate.",
+  "description": "Give your AI agents a workspace of their own, with the tools, access and continuity to carry useful work forward.",
+  "status": "Blueprint published",
+  "status_detail": "Standalone runtime qualification is next. The specification and bootstrap Skill are available now.",
+  "primary_label": "Explore the blueprint",
+  "primary_url": "master.html",
+  "secondary_label": "View source",
+  "secondary_url": "https://github.com/peecos/agent-vm-starter",
+  "purpose": "Your work continues beyond a chat.",
+  "purpose_body": "Bring research, building and everyday organization into an owner-controlled workspace. Choose the agents and tools that fit the work, and keep the context that lets the next session continue.",
+  "diagram_title": "One workspace. Room to grow.",
+  "diagram": [
+    [
+      "01",
+      "You",
+      "Set the purpose and access."
+    ],
+    [
+      "02",
+      "Your chosen agents",
+      "Work through their own native interfaces."
+    ],
+    [
+      "03",
+      "A complete workspace",
+      "Tools, files, browser and durable context."
+    ]
+  ],
+  "diagram_note": "PIOS is an optional connection. The workspace is independently useful.",
+  "features": [
+    [
+      "A real working environment",
+      "Terminal, desktop, browser tooling and development tools belong in the complete workspace blueprint."
+    ],
+    [
+      "The agents you choose",
+      "Claude Code CLI and Codex CLI are recommended references. Other capable agents can qualify through the same operating contract."
+    ],
+    [
+      "Continuity across sessions",
+      "Preserve work, stable identities and source references, with existing History providing the shared perspective."
+    ],
+    [
+      "Access on your terms",
+      "Private browser and terminal access, with explicit settings, accounts and owner recovery."
+    ],
+    [
+      "Connect when useful",
+      "Use the workspace alone, connect an external PIOS, or choose the combined deployment profile."
+    ],
+    [
+      "Grow from actual needs",
+      "Start small. Additional persistent roles and capabilities emerge from useful work; a name or template does not activate an agent."
+    ]
+  ],
+  "steps": [
+    [
+      "Read the specification",
+      "Choose the full workspace baseline and the interfaces you will use."
+    ],
+    [
+      "Give the Skill to your agent",
+      "Use the documented bootstrap and record the selected runtime, access and first-use evidence."
+    ],
+    [
+      "Qualify one useful workflow",
+      "Prove the workspace through actual work, reconnect and recovery before treating it as ready."
+    ]
+  ],
+  "resources": [
+    [
+      "Bootstrap Skill",
+      "skills/agent-vm-bootstrap/SKILL.md"
+    ],
+    [
+      "First-use worksheet",
+      "docs/FIRST-USE.template.md"
+    ],
+    [
+      "Acceptance and roadmap",
+      "ROADMAP.md"
+    ]
+  ],
+  "faqs": [
+    [
+      "Is this a preconfigured team of named agents?",
+      "No. Staff in a Box is the nickname for the workspace. Persistent agents are created deliberately from actual needs; their identity, adoption and running state remain separate."
+    ],
+    [
+      "Do I need PIOS?",
+      "The workspace works as an independent design. PIOS can be absent, connected remotely through governed interfaces, or placed beside the workspace using the separate combined profile."
+    ],
+    [
+      "Can I download a ready-made image?",
+      "This repository currently publishes the blueprint and Skill. Standalone runtime acceptance and a golden image are later roadmap milestones."
+    ]
+  ],
+  "site_url": "https://peecos.github.io/agent-vm-starter/",
+  "source_url": "https://github.com/peecos/agent-vm-starter",
+  "master": "index.html"
+}
