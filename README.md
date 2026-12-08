@@ -7,6 +7,7 @@ optionally connected to an external PIOS through governed interfaces.
 
 - [Public master](SPECIFICATION.md) and [readable publication](https://peecos.github.io/agent-vm-starter/master.html)
 - [Persistent agents, roles and History](docs/agent-identity-and-history.md)
+- [Shared email inbox and agent attribution](docs/shared-email-inbox.md)
 - [First-use worksheet](docs/FIRST-USE.template.md)
 - [Standalone acceptance](docs/acceptance.md) and [roadmap](ROADMAP.md)
 - [Bootstrap and bounded support Skill](skills/agent-vm-bootstrap/SKILL.md)

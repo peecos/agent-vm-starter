@@ -1,6 +1,6 @@
 # Agent VM Starter
 
-Version 0.2 · December 8, 2026 · Standalone public workspace specification.
+Version 0.3 · December 8, 2026 · Standalone public workspace specification.
 
 This is the canonical public master for the independently useful Agent VM. It
 preserves the complete generic workspace contract adapted from the owner-provided
@@ -203,12 +203,16 @@ need explicit recipient binding, expiry and replay protection.
 
 ## 8. Optional integrations
 
-Optional email onboarding has an assigned owner/address, scoped inbox credential,
-account confirmation, protected device pairing and revocation/recovery procedure.
-Email/domain authentication alone is not human identity or shell authorization.
-Bound attachments, retries and loops; preserve message identity and deliberate
-recipient choice. Normal access must work without email. No email provider is
-mandatory or activated by this document.
+Optional email follows the [shared-inbox contract](docs/shared-email-inbox.md).
+Prefer one owner-environment inbox with explicit agent attribution and accountable
+routing. New conversations use an agent label and unique conversation reference;
+replies preserve the subject/header chain, including during agent handoff. Keep
+agent, assignment, execution, work, conversation and send-operation identities
+separate. Use scoped connector custody, selected recipients and durable uncertain-
+send recovery; inbound email is not action authority. Confirm the intended account
+and owner through a protected setup route, with device pairing and revocation/
+recovery where applicable. Normal workspace access remains useful without email;
+no provider, responder or mailbox is activated by this specification.
 
 Optional voice reuses an existing separately selected voice agent and adds a
 bounded connector to the chosen session runtime. Preserve its speech stack,

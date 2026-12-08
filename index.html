@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="source-sha256" content="5177ce59baab49f278cc6f398d1fb8856cab9be3765628a01ceb01916f0dbf80"><title>Agent VM Starter — peecos</title>
+<meta name="source-sha256" content="d5537f687206ce2347c245ce15957f5ee874f9f67514a2fcba5172f0c7f13e1f"><title>Agent VM Starter — peecos</title>
 <style>:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;overflow-wrap:anywhere;background:#f8faf9;color:#203331;font:17px/1.65 system-ui,sans-serif}main{max-width:980px;margin:auto;padding:36px 24px 80px}a{color:#126c63}h1,h2,h3{line-height:1.2}h2{margin-top:2.4em}nav{border:1px solid #cadbd5;border-radius:12px;padding:16px 24px;background:white}table{display:block;overflow-x:auto;border-collapse:collapse;margin:24px 0;font-size:.93rem}td,th{padding:10px;border:1px solid #cadbd5;text-align:left;vertical-align:top}th{background:#edf4f1}pre{overflow:auto;background:#eef3f1;padding:18px}code{overflow-wrap:anywhere}footer{margin-top:48px;border-top:1px solid #cadbd5;padding-top:18px;font-size:.9rem}</style></head>
 <body><main><p><a href="https://www.peecos.org/">peecos</a> · Independent agent workspace · Documentation release</p>
 <nav aria-label="Contents"><div class="toc">
@@ -25,7 +25,7 @@
 </ul>
 </div>
 </nav><h1 id="agent-vm-starter">Agent VM Starter</h1>
-<p>Version 0.2 · December 8, 2026 · Standalone public workspace specification.</p>
+<p>Version 0.3 · December 8, 2026 · Standalone public workspace specification.</p>
 <p>This is the canonical public master for the independently useful Agent VM. It
 preserves the complete generic workspace contract adapted from the owner-provided
 Starter v0.9 and its December 8 identity alignment. The generated index.html is
@@ -213,12 +213,16 @@ with synthetic values across enabled paths. No secrets in ordinary chat, email,
 shared notes, synchronized folders or public output. Short-lived enrollment codes
 need explicit recipient binding, expiry and replay protection.</p>
 <h2 id="8-optional-integrations">8. Optional integrations</h2>
-<p>Optional email onboarding has an assigned owner/address, scoped inbox credential,
-account confirmation, protected device pairing and revocation/recovery procedure.
-Email/domain authentication alone is not human identity or shell authorization.
-Bound attachments, retries and loops; preserve message identity and deliberate
-recipient choice. Normal access must work without email. No email provider is
-mandatory or activated by this document.</p>
+<p>Optional email follows the <a href="docs/shared-email-inbox.md">shared-inbox contract</a>.
+Prefer one owner-environment inbox with explicit agent attribution and accountable
+routing. New conversations use an agent label and unique conversation reference;
+replies preserve the subject/header chain, including during agent handoff. Keep
+agent, assignment, execution, work, conversation and send-operation identities
+separate. Use scoped connector custody, selected recipients and durable uncertain-
+send recovery; inbound email is not action authority. Confirm the intended account
+and owner through a protected setup route, with device pairing and revocation/
+recovery where applicable. Normal workspace access remains useful without email;
+no provider, responder or mailbox is activated by this specification.</p>
 <p>Optional voice reuses an existing separately selected voice agent and adds a
 bounded connector to the chosen session runtime. Preserve its speech stack,
 conversation/memory, client and provider choices. Discovery, scoped delegation,

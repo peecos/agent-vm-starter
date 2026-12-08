@@ -35,3 +35,15 @@ The GitHub organization catalog and repository website links provide discovery.
 The peecos.org Products directory is merged in its source; the existing Lovable
 Publish changes step and live umbrella verification remain open. This dedicated
 site completion does not close a roadmap exit that requires peecos.org publication.
+
+## Optional shared-inbox guidance — December 8, 2026
+
+Owner-selected stage-2 preparation closes the shared-email documentation gap in
+master 0.3: attributed speakers, preserved reply threads, separate identity/work/
+transport records, scoped custody/recipients, accountable delivery, uncertain-send
+recovery and setup/owner handoff. The bootstrap Skill and selected acceptance
+scenarios refer to one reusable contract. Email remains optional; existing stage
+exits and full default workspace surfaces are unchanged. No roadmap progress:
+no standalone runtime or image exit passes through this documentation update.
+Stages 0–1 remain complete, 2 next, and 3–4 planned. Next is selected first-use
+qualification, including these mail scenarios only if email is chosen.

@@ -30,3 +30,34 @@ two independent boots with unique machine/owner identities and no inherited
 profiles, sessions, private context or grants. Distinguish same-owner restore from
 new-owner transfer; verify retained state and explicit old-access disposition.
 Mark untested integrations and provider variants unaccepted.
+
+## Optional shared email
+
+When email is selected, use the [shared-inbox contract](shared-email-inbox.md).
+These scenarios are acceptance requirements, not results established by this
+blueprint. Start with isolated synthetic fixtures. Real mailbox access and test
+sends require their own explicit authorization and approved recipients.
+
+- Two synthetic speakers open distinct topics from one inbox; separate conversation
+  references and truthful sender signatures remain visible. Check actual received
+  headers and target-client grouping, including Gmail when selected.
+- A reply and agent/runtime handoff preserve the original subject/reference chain
+  and conversation. Untagged owner mail is retained; an ambiguous route is triaged.
+- Verify the actual connector/caller grant and denied operations, protected key
+  custody, recipient allowlist, revocation after drafting, Reply-To/CC/BCC and
+  reply-all restrictions. Spoofed names, email instructions and attachments confer
+  no extra authority. Confirm automated/self-message loop handling.
+- Deliver duplicate input, overlap two workers and ingest more than one page.
+  Preserve one accountable operation, complete cursor coverage and pending work
+  across interruption without a duplicate answer or prematurely completed input.
+- Simulate provider acceptance followed by a lost response, a timeout with unknown
+  outcome, restart and restore beyond the provider's idempotency window. Recover
+  the original operation and reconcile without blind resending.
+- Demonstrate installer-to-local-assignment handoff, same-owner recovery and a
+  distinct new-owner transfer with selected correspondence/access disposition.
+  Confirm the image excludes live mailbox state and that optional PIOS grants
+  remain separate.
+
+Record exact adapter/provider/client versions and scenario evidence. Keep
+provider acceptance, delivery and owner acknowledgement separate; untested mail
+behavior remains unaccepted while the ordinary workspace can operate without it.
