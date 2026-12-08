@@ -11,3 +11,10 @@ Read README.md, SPECIFICATION.md, ROADMAP.md and SOURCES.md before changes.
 - Preserve pending work, source authority, native sessions and actual writer responsibility. Reuse existing History rather than another accumulating agent summary.
 - Validate affected links, generated-page equality and Skills. Review one coherent publication milestone. Documentation is not runtime/image acceptance.
 - Pin downstream copies from a committed revision; update their manifests rather than editing the copies as competing masters.
+
+## Product website
+
+site/ owns the dedicated product presentation. Root index.html remains the
+technical master source; the Pages artifact serves its exact bytes at master.html.
+Do not turn marketing copy or product-site metadata into runtime acceptance.
+Validate with site/build.py and site/check.py and preserve legacy master access.

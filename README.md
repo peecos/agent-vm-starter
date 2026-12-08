@@ -1,9 +1,11 @@
-# Agent VM Starter
+# Agent VM Starter — Staff in a Box
+
+[Dedicated product website](https://peecos.github.io/agent-vm-starter/) · [peecos umbrella](https://www.peecos.org/) · [Technical master](https://peecos.github.io/agent-vm-starter/master.html)
 
 A complete owner-controlled computer for AI agent work, useful independently and
 optionally connected to an external PIOS through governed interfaces.
 
-- [Public master](SPECIFICATION.md) and [readable publication](https://peecos.github.io/agent-vm-starter/)
+- [Public master](SPECIFICATION.md) and [readable publication](https://peecos.github.io/agent-vm-starter/master.html)
 - [Persistent agents, roles and History](docs/agent-identity-and-history.md)
 - [First-use worksheet](docs/FIRST-USE.template.md)
 - [Standalone acceptance](docs/acceptance.md) and [roadmap](ROADMAP.md)
