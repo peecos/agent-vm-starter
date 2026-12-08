@@ -80,6 +80,11 @@ Relevance and professional specialization are soft boundaries; source rights,
 provider/audience disclosure, organization duties, credentials, spending and
 protected writer ownership remain enforceable boundaries.
 
+For email, the [shared-inbox contract](shared-email-inbox.md) keeps the mailbox
+separate from its speakers. Attribute each actual sender, preserve conversations
+across handoff, and keep original operation/History references. A shared address
+or subject label is not an identity adoption or access grant.
+
 ## Source authority, images and ownership
 
 Profiles link their authoritative definition, revision, instructions/deployed

@@ -40,6 +40,18 @@ delegation; enable only a verified accountable assignment. No fixed names or
 roster are boot defaults. Preserve original History, observed runtime state and
 actual executor attribution; do not build another accumulating agent summary.
 
+## Optional shared email
+
+If email is selected, read the [shared-inbox contract](../../docs/shared-email-inbox.md)
+and its [acceptance scenarios](../../docs/acceptance.md#optional-shared-email).
+Use one selected owner inbox with attributable speakers and accountable delivery;
+retain subject/reply chains and original conversation/work/operation IDs across
+handoff. Verify the chosen connector, credential custody, callers and recipients.
+Reading/drafting is distinct from authorized sending. Reconcile uncertain sends
+before retry, including after restore. Do not start a responder from this Skill.
+Qualify selected behavior and transfer operating responsibility to the local
+assignment; retain the setup agent as owner-requested support.
+
 ## Optional external PIOS
 
 The workspace remains useful with PIOS absent. If selected, verify an existing

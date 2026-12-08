@@ -6,6 +6,7 @@ Read README.md, SPECIFICATION.md, ROADMAP.md and SOURCES.md before changes.
 - Preserve the complete default surface stack. This is useful without PIOS; a remote PIOS connection is optional and scoped.
 - Shared PIOS architecture retains upstream authority. Its persistent-profile format is optional; role recognition, identity adoption, enabled operation and observed runtime are separate.
 - Use docs/agent-identity-and-history.md for profile creation, handoff, images and transfer. Actual needs govern creation; no fixed named roster or registry is required.
+- For selected email, read docs/shared-email-inbox.md. Preserve current recipients, attributable speakers, reply chains and original uncertain-send operations; publication grants no live mail authority.
 - Any capable agent is eligible. Claude Code CLI and Codex CLI are recommendations, not unmeasured compatibility claims.
 - Keep private instance/owner data, internal hostnames, credentials, personal names/personas and raw transcripts out of the public repository. Attribution to the author is public.
 - Preserve pending work, source authority, native sessions and actual writer responsibility. Reuse existing History rather than another accumulating agent summary.

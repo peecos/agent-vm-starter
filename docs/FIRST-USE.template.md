@@ -11,6 +11,7 @@ keep credentials in protected custody and reference them without values.
 - Optional profile proposal only if actual need justifies one; adoption evidence:
 - Existing History/Updates, per-source coverage and current/pending work:
 - PIOS absent, or selected external destination/contract/scoped grant:
+- Optional email, if selected: mailbox/account and credential references; accountable assignment; permitted callers/correspondents; send authority; conversation/operation ledger and recovery; evidence:
 - Actual test/result, original operation IDs, unknown effects and next action:
 
 Complete one useful task, find the artifact and reconnect to the same work.

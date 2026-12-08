@@ -85,6 +85,10 @@
     [
       "Acceptance and roadmap",
       "ROADMAP.md"
+    ],
+    [
+      "Shared email inbox",
+      "docs/shared-email-inbox.md"
     ]
   ],
   "faqs": [
