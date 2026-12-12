@@ -2,29 +2,29 @@
   "repo": "agent-vm-starter",
   "name": "Staff in a Box",
   "technical_name": "Agent VM Starter",
-  "kind": "Independent agent workspace",
+  "kind": "Portable Pals, with a complete VM workspace",
   "headline": "Staff in a Box",
-  "lead": "A dedicated computer for the work you delegate.",
-  "description": "Give your AI agents a workspace of their own, with the tools, access and continuity to carry useful work forward.",
+  "lead": "Your Pals, their skills and a place to work.",
+  "description": "Bring continuing AI collaborators, skills and execution together. Agent VM Starter provides a complete workspace, with PIOS optional.",
   "status": "Blueprint published",
   "status_detail": "Standalone runtime qualification is next. The specification and bootstrap Skill are available now.",
   "primary_label": "Explore the blueprint",
   "primary_url": "master.html",
   "secondary_label": "View source",
   "secondary_url": "https://github.com/peecos/agent-vm-starter",
-  "purpose": "Your work continues beyond a chat.",
-  "purpose_body": "Bring research, building and everyday organization into an owner-controlled workspace. Choose the agents and tools that fit the work, and keep the context that lets the next session continue.",
-  "diagram_title": "One workspace. Room to grow.",
+  "purpose": "Relationships continue as tools change.",
+  "purpose_body": "Pals keep a continuing identity across threads, models and machines. Technical agents provide the execution. Start with the collaborators useful to you, and use the VM workspace when it fits.",
+  "diagram_title": "You, your Pals and their working environment.",
   "diagram": [
     [
       "01",
-      "You",
-      "Set the purpose and access."
+      "You and your Pals",
+      "Continuing relationships and useful perspectives."
     ],
     [
       "02",
-      "Your chosen agents",
-      "Work through their own native interfaces."
+      "Skills and technical agents",
+      "Scoped work across conversations and runtimes."
     ],
     [
       "03",
@@ -32,15 +32,15 @@
       "Tools, files, browser and durable context."
     ]
   ],
-  "diagram_note": "PIOS is an optional connection. The workspace is independently useful.",
+  "diagram_note": "Staff can include independently hosted Pals. This repository supplies the VM reference blueprint; PIOS remains optional.",
   "features": [
     [
       "A real working environment",
       "Terminal, desktop, browser tooling and development tools belong in the complete workspace blueprint."
     ],
     [
-      "The agents you choose",
-      "Claude Code CLI and Codex CLI are recommended references. Other capable agents can qualify through the same operating contract."
+      "Portable collaborators",
+      "Keep one definition, persistent threads and clear work responsibility as technical execution changes."
     ],
     [
       "Continuity across sessions",
@@ -89,6 +89,10 @@
     [
       "Shared email inbox",
       "docs/shared-email-inbox.md"
+    ],
+    [
+      "Pal definitions and staff blueprints",
+      "docs/pal-integration.md"
     ]
   ],
   "faqs": [
@@ -103,6 +107,10 @@
     [
       "Can I download a ready-made image?",
       "This repository currently publishes the blueprint and Skill. Standalone runtime acceptance and a golden image are later roadmap milestones."
+    ],
+    [
+      "Do I need a fixed team of named agents?",
+      "No. Start with useful relationships and existing tools. More execution capacity need not create another Pal."
     ]
   ],
   "site_url": "https://peecos.github.io/agent-vm-starter/",

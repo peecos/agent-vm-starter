@@ -20,9 +20,13 @@ is selected, separately verify its actual destination, supported contract, scope
 actor, permitted and denied operations; do not initialize or take over that PIOS.
 Combined deployment has additional package isolation and shared-load acceptance.
 
-When a persistent profile is selected, demonstrate its attributable adoption,
-accountable assignment, actual bindings and fresh-occupant context recovery from
-existing History plus newer work. No fixed roster or broad registry is a prerequisite.
+When a Pal is selected, demonstrate authoritative definition loading, preserved
+identity, stable conversation/native bindings and fresh-execution recovery from
+existing History plus newer work. Validate the selected assignment scopes and
+legacy mapping without losing additional assignments, original fields or pending
+operations. A definition can precede activation; no roster or registry is required.
+Use the [integration checks](pal-integration.md#qualify-only-the-changed-behavior)
+for the behavior this implementation actually supports.
 Skill/name/profile presence does not prove authority, expertise or model use.
 
 Golden-image release additionally needs a reproducible artifact/inventory/checksum,

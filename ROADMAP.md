@@ -47,3 +47,14 @@ exits and full default workspace surfaces are unchanged. No roadmap progress:
 no standalone runtime or image exit passes through this documentation update.
 Stages 0–1 remain complete, 2 next, and 3–4 planned. Next is selected first-use
 qualification, including these mail scenarios only if email is chosen.
+
+## PAL alignment — December 12, 2026
+
+Owner-selected source and continuity milestone: consume the portable Pal model,
+explicit definition loading, persistent threads and concurrent scoped assignments.
+Update generic masters/Skills and reusable blueprints, preserve legacy identities
+through a versioned mapping, and refresh downstream pins deliberately. The combined
+reference may qualify an additive mapping of its existing assistant; this does not
+activate another Pal or native Core/Builder authority. Existing runtime/image exits
+remain unchanged. Source publication and actual runtime qualification are recorded
+separately. No fixed roster or new general-purpose PAL service is required.

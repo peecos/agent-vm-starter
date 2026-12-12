@@ -31,14 +31,20 @@ and protected credential references without inheriting the provisioner's secrets
 paid jobs, folder trust or broad authority. Complete the first-use worksheet with
 one bounded task and verify a useful artifact, reconnect and independent recovery.
 
-## Grow agents through use
+## Grow Pals and execution through use
 
-Use existing capabilities/Skills and bounded workers when sufficient. Create a
-persistent identity only for a justified continuing need, distinct relationship,
-perspective, independence or capacity. Adoption follows the owner or explicit
-delegation; enable only a verified accountable assignment. No fixed names or
-roster are boot defaults. Preserve original History, observed runtime state and
-actual executor attribution; do not build another accumulating agent summary.
+Read the [integration guide](../../docs/pal-integration.md). Use an existing Pal,
+Skill or bounded technical worker when suitable. Create a Pal for a distinct
+continuing relationship or perspective; extra capacity normally needs additional
+executions. Establish identity/name and one authoritative definition, or preserve
+an existing identity through the versioned legacy mapping. Explicitly load the
+selected PAL.md or its declared source; a filename supplies no automatic support.
+
+Keep persistent threads, concurrent scoped assignments and actual sessions
+separate. General is optional and scoped to the applicable relationship; it is
+not a mandatory router. Preserve History/source coverage, operations and writers.
+No fixed names, roster or model loops are boot defaults. Golden images can carry
+reusable blueprints, never an owner's individual identity, history or grants.
 
 ## Optional shared email
 
