@@ -36,3 +36,7 @@ without publishing private mailbox, correspondent or credential bindings. The
 revision and Gmail documentation. The provider-neutral meanings govern this
 profile; SDK shape and client threading still require implementation qualification.
 Downstream compositions retain their recorded pins until a deliberate source refresh.
+
+## PAL alignment — December 12, 2026
+
+Master 0.4 consumes [PAL at ab251934fc96354c316f8277132412cebd03ae5a](https://github.com/peecos/pios/blob/ab251934fc96354c316f8277132412cebd03ae5a/docs/pal-v0.1.md). PAL is independent of PIOS/EIOS and supplies portable human-facing identity semantics; existing PIOS contracts retain their separate authority. The earlier December 8 profile remains a legacy compatibility format. Definitions, thread and assignment references preserve original identities through an explicit versioned mapping. This source revision adds no new deployment or runtime acceptance.

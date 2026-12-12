@@ -75,10 +75,10 @@ mandatory schema or a new registry.
 | Reference | Purpose |
 | --- | --- |
 | Mailbox/account | Actual sending/receiving resource and owner binding |
-| Agent profile | Stable identity, if deliberately established; otherwise explicitly absent |
+| Pal / technical speaker | Persistent human-facing identity where selected, separately from the actual technical sender; preserve legacy identity mappings |
 | Assignment and execution | Current responsibility and actual runtime/session/host; unknown facts remain unknown |
 | Work | Existing task or outcome, independent of a conversation |
-| Conversation | Durable correspondence context; may cover several messages or work references |
+| Conversation / Pal thread | Stable thread identity where used, bound to the Pal and relationship scope; provider IDs and work references remain separate |
 | Provider message/thread and email Message-ID | Provider-scoped transport records and reference-header chain; retain each namespace |
 | Send operation | One immutable prepared send/reply with its authorization, payload, attempts and outcome |
 
@@ -185,3 +185,14 @@ Primary references, checked December 8, 2026:
 
 Read this with [persistent-agent continuity](agent-identity-and-history.md), the
 [first-use worksheet](FIRST-USE.template.md), and the [workspace master](../SPECIFICATION.md).
+
+## PAL contact and thread bindings
+
+A mailbox address is a scoped contact binding and can represent several Pals.
+Keep the current actual-speaker attribution truthful, with technical runtime
+provenance available separately. Preserve an adopted speaker identity and each
+continuing Pal thread across handoff; retain provider thread/message identifiers
+in their original namespaces. A new topic need not enter General, and multiple
+scoped assignments can use distinct conversations. Adding a Pal definition or
+changing its name grants no send authority, changes no recipient allowlist and
+must not replay an existing send. Use the [integration guide](pal-integration.md).
