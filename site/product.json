@@ -39,7 +39,7 @@
       "Terminal, desktop, browser tooling and development tools belong in the complete workspace blueprint."
     ],
     [
-      "Portable collaborators",
+      "Portable Pals",
       "Keep one definition, persistent threads and clear work responsibility as technical execution changes."
     ],
     [
@@ -98,7 +98,7 @@
   "faqs": [
     [
       "Is this a preconfigured team of named agents?",
-      "No. Staff in a Box is the nickname for the workspace. Persistent agents are created deliberately from actual needs; their identity, adoption and running state remain separate."
+      "No. Staff combines useful Pal relationships, skills and technical execution. Start from actual needs; extra execution capacity need not create another Pal. Installing the blueprint does not adopt or activate individuals."
     ],
     [
       "Do I need PIOS?",
@@ -107,10 +107,6 @@
     [
       "Can I download a ready-made image?",
       "This repository currently publishes the blueprint and Skill. Standalone runtime acceptance and a golden image are later roadmap milestones."
-    ],
-    [
-      "Do I need a fixed team of named agents?",
-      "No. Start with useful relationships and existing tools. More execution capacity need not create another Pal."
     ]
   ],
   "site_url": "https://peecos.github.io/agent-vm-starter/",
